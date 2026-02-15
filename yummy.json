@@ -1,0 +1,25 @@
+{
+    "version": "1.0.10",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/GarroshIcecream/yummy/releases/download/v1.0.10/yummy_1.0.10_windows_amd64.zip",
+            "bin": [
+                "yummy.exe"
+            ],
+            "hash": "e25651d8b4ce03f7a31c3076379a8907a9edd0a96ae1ab0a661ef04df5201913"
+        },
+        "arm64": {
+            "url": "https://github.com/GarroshIcecream/yummy/releases/download/v1.0.10/yummy_1.0.10_windows_arm64.zip",
+            "bin": [
+                "yummy.exe"
+            ],
+            "hash": "8d0a24bf82d2aba60363b2b11cc3025d9623b0be747eedb75f949e0d55af969b"
+        }
+    },
+    "homepage": "https://github.com/GarroshIcecream/yummy",
+    "license": "MIT",
+    "description": "Terminal-based cookbook manager and recipe assistant",
+    "persist": [
+        ".yummy"
+    ]
+}
