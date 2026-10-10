@@ -1,19 +1,19 @@
 {
-    "version": "1.0.10",
+    "version": "1.1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GarroshIcecream/yummy/releases/download/v1.0.10/yummy_1.0.10_windows_amd64.zip",
+            "url": "https://github.com/GarroshIcecream/yummy/releases/download/v1.1.0/yummy_1.1.0_windows_amd64.zip",
             "bin": [
                 "yummy.exe"
             ],
-            "hash": "e25651d8b4ce03f7a31c3076379a8907a9edd0a96ae1ab0a661ef04df5201913"
+            "hash": "fc5ef618ca43c4653b67e24b03ac734b1335c9426b8a7ee645a30e0c8ea31bd3"
         },
         "arm64": {
-            "url": "https://github.com/GarroshIcecream/yummy/releases/download/v1.0.10/yummy_1.0.10_windows_arm64.zip",
+            "url": "https://github.com/GarroshIcecream/yummy/releases/download/v1.1.0/yummy_1.1.0_windows_arm64.zip",
             "bin": [
                 "yummy.exe"
             ],
-            "hash": "8d0a24bf82d2aba60363b2b11cc3025d9623b0be747eedb75f949e0d55af969b"
+            "hash": "f070d99287b64e1a36941835f9eeb65a740cf32f7e5a9eb1b6c3906c5411c7ae"
         }
     },
     "homepage": "https://github.com/GarroshIcecream/yummy",
